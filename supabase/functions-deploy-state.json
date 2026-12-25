@@ -1,0 +1,13 @@
+{
+  "projectId": "73932341",
+  "functions": {
+    "order-notifications": {
+      "hasChanged": false,
+      "hash": "679326cf26d0fc959e5a1b190f4dc22eebd267b586200644d059281037d238b4"
+    },
+    "razorpay-checkout": {
+      "hasChanged": false,
+      "hash": "3f7fd8ba7f384053985aa2f6946739e24817639d0144999a0f0c1a7d8a25e51f"
+    }
+  }
+}
